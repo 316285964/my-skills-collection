@@ -1,8 +1,18 @@
 ---
 name: ai-due-diligence-report
+displayName: AI尽调报告生成器
+displayName_en: AI Due Diligence Report Generator
 description: 一键生成公司尽调报告——输入公司名或股票代码，自动产出结构化尽调报告初稿，覆盖工商信息、财务数据、股权结构、舆情风险、行业对标、投资结论。适用于券商研究员、VC/PE 尽调、FA、投行分析师、财务顾问。
+description_zh: 一键生成公司尽调报告——输入公司名或股票代码，自动产出结构化尽调报告初稿，覆盖工商信息、财务数据、股权结构、舆情风险、行业对标、投资结论。适用于券商研究员、VC/PE 尽调、FA、投行分析师、财务顾问。
+description_en: One-click due diligence report generation — input company name or stock code, auto-generate a structured due diligence report draft covering business registration, financials, equity structure, public opinion risks, industry benchmarking, and investment conclusions. For securities researchers, VC/PE due diligence, FA, I-bank analysts, and financial advisors.
+tags: [投研, 尽调, 财务分析, 股权结构, 行业对标, 投资结论]
+icon: 📊
+author: 316285964
+license: MIT
+schema_version: "1.0"
+version: "0.1.0"
 metadata:
-  author: your-name
+  author: 316285964
   version: "0.1.0"
   argument-hint: <公司名或股票代码>
 ---

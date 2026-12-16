@@ -1,8 +1,18 @@
 ---
 name: xiaohongshu-content-calendar
+displayName: 小红书/抖音内容运营工作台
+displayName_en: Xiaohongshu/Douyin Content Operations Workbench
 description: 一键生成小红书/抖音内容运营工作台——输入产品或赛道，自动产出7天内容日历、发布文案、封面文案。覆盖选题→脚本→文案→排期→复盘全流程。适用于自媒体运营、电商卖家、品牌市场、个人创作者。
+description_zh: 一键生成小红书/抖音内容运营工作台——输入产品或赛道，自动产出7天内容日历、发布文案、封面文案。覆盖选题→脚本→文案→排期→复盘全流程。适用于自媒体运营、电商卖家、品牌市场、个人创作者。
+description_en: One-click Xiaohongshu/Douyin content operations workbench — input product/track/brand, auto-generate a 7-day content calendar, publish copy, and cover copy. Covers topic selection → script → copy → scheduling → review. For self-media operators, e-commerce sellers, brand marketers, and personal creators.
+tags: [小红书, 抖音, 内容运营, 内容日历, 发布文案, 封面文案]
+icon: 📝
+author: 316285964
+license: MIT
+schema_version: "1.0"
+version: "0.1.0"
 metadata:
-  author: your-name
+  author: 316285964
   version: "0.1.0"
   argument-hint: <产品/赛道/品牌>
 ---
