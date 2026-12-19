@@ -1,5 +1,8 @@
 # My Skills Collection
 
+[![skills.sh](https://skills.sh/b/316285964/my-skills-collection)](https://skills.sh/316285964/my-skills-collection)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 两个 Skill 的聚合仓库，覆盖投研尽调和内容运营两个垂直场景。
 
 ## Skills
